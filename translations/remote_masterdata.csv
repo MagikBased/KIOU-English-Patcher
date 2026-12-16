@@ -1756,3 +1756,598 @@ That single bite warms the heart more deeply than any present."
 金色の雪華を纏った特別な駒。宿舎で設定することで駒を変更できる。,Special pieces adorned with golden snowflakes. Change your pieces from the Lodge.
 星空の下、聖夜の灯がまたたく盤面。宿舎で設定することで将棋盤を変更できる。,A board where Christmas lights twinkle beneath the stars. Change your board from the Lodge.
 雪舞う月夜を、聖夜の使いが渡る特別な盤面。宿舎で設定することで将棋盤を変更できる。,A special board where Santa crosses a snowy moonlit night. Change your board from the Lodge.
+最後まで指す,Play to the end
+玉を動かす,Move king
+飛車・角をただで取られない,rook/bishop cannot be taken for free
+6手以内に、駒を3枚取ろう,Capture 3 pieces within 6 moves
+8手以内に、玉を詰まそう,Checkmate the king within 8 moves
+飛車をただで取られない,rook cannot be taken for free
+10手以内に飛車先か角道を開く,Open rook file or bishop diagonal within 10 moves
+20手以内に玉を動かす,Move king within 20 moves
+金か銀を玉のそばに置く,Place gold or silver near king
+10手以内に飛車先または角道を開く,Open rook file or bishop diagonal within 10 moves
+玉を初期位置から移動する,Move king from its initial position
+大駒をただで失わない,Don't lose a major piece for free
+20手到達で完了,Completed by reaching 20 moves
+ただ取りを2回以内に抑える,Limit free captures to 2
+聖夜杯 ～特大ケーキ争奪戦！～,Christmas Eve Cup - Battle for the Giant Cake!
+1日ログインする,Log in for 1 day
+2日ログインする,Log in for 2 days
+対局で1勝する,Win 1 game
+対局で5勝する,Win 5 matches
+対局で15勝する,Win 15 games
+対局を1回観戦する,Watch a game once
+ストーリーを全話読む,Read the full story
+7日ログインする,Log in for 7 days
+ランク対局で50勝する,Win 50 games in ranked games
+天龍杯,Tenryu Cup
+桜花杯,Cherry Blossom Cup
+白狼杯,White Wolf Cup
+橙花杯,Orange Blossom Cup
+氷雪杯,Ice and Snow Cup
+黒蝶杯,Black Butterfly Cup
+序章,Prologue
+出会いと始め方,Meeting and Getting Started
+第1章,Chapter 1
+盤上の世界へようこそ,Welcome to the World of Shogi
+歩兵,pawn
+第2章,Chapter 2
+八種類の駒を知ろう,Learn the Eight Types of Pieces
+銀将,Silver General
+第3章,Chapter 3
+駒を取って味方にしよう,Capture Pieces and Make Them Your Allies
+桂馬,knight
+第4章,Chapter 4
+敵陣で駒を強くしよう,Strengthen Pieces in the Enemy Camp
+角行,bishop
+第5章,Chapter 5
+王手をかけよう,Learn to Give Check
+金将,Gold General
+第6章,Chapter 6
+詰みを覚えよう,Learn Checkmate
+飛車,rook
+反則を覚えよう,Learn the Illegal Moves
+香車,lance
+少ない駒で勝負,Play with Fewer Pieces
+玉将,king
+一局の流れを知ろう,Learn the Flow of a Match
+王を安全な場所へ動かそう,Move the king to a safe place
+飛車を働かせよう,Put the Rook to Work
+角を働かせよう,Put the Bishop to Work
+駒を協力させよう,Make Your Pieces Work Together
+駒得を目指そう,Aim for material gain
+相手の狙いを考えよう,Consider Your Opponent's Aim
+最後まで勝ち切ろう,Convert the Win
+龍王,Dragon King
+一局を通して指そう,Let's play through the game
+王将,king
+基本の振り返りと次の準備,Reviewing the basics and preparing for the next step
+未来の棋士へ、はじめまして,"Nice to meet you, future shogi player."
+棋桜でさくらと出会う,Meet Sakura at Kizakura
+あなたのことを教えてください,tell me about yourself
+いまの将棋を伝える,Tell Us About Your Shogi Experience
+お知らせの設定,Notification settings
+毎日のお知らせを決める,Decide daily notifications
+初段への道、開幕！,The road to first dan begins!
+初段への道を歩き出す,Start on the path to first dan
+将棋盤を見てみよう,Let's take a look at the shogi board
+マスを筋と段で数える,Count Squares by File and Rank
+将棋盤が81マスだと知っている,I know that the shogi board has 81 squares.
+筋（縦）と段（横）の数え方が分かる,Understand How Files (Vertical) and Ranks (Horizontal) Are Numbered
+マスの名前を読める,Read Square Coordinates
+自分の陣地と相手の陣地,your position and your opponent's position
+自陣と敵陣を見分ける,Distinguish between your camp and enemy camp
+敵陣がどこか分かる,I know where enemy camp is
+自陣がどこか分かる,I know where your camp is
+相手から見ると自陣と敵陣が逆になると分かる,"From the other party's perspective, you can see that your camp and enemy camp are reversed."
+敵陣に入った駒は強くなれると知っている,I know that the piece that entered enemy camp can become stronger.
+手番と一手の進め方,Turns and How Moves Work
+交互に1手ずつ指す,"Play One Move at a Time, Alternating Turns"
+1手が何を指すか言える,Explain What Counts as One Move
+交互に指すことが分かる,Understand That Players Alternate Moves
+相手の手を見てから指せる,Play After Observing the Opponent's Move
+棋譜の▲は先手、△は後手の印だと分かる,You can see that ▲ in game record is Black and △ is White.
+駒を動かしてみよう,Let's move piece
+駒を動かす,Move piece
+駒をタップすると、動けるマスが光ると分かる,"When you tap piece, you can see that the movable squares will light up."
+光ったマスをタップすると、駒が動くと分かる,"When you tap the illuminated square, you will see that piece moves."
+動けるマスは、駒によって違うと分かる,You can see that the squares that can be moved differ depending on piece
+一歩ずつ進む「歩」,“pawn” advances one pawn at a time
+歩を1マス進める,Advance pawn one space
+歩を前に1マス動かせる,pawn can be moved forward one square.
+歩が動けない方向を見分けられる,Can identify the direction in which pawn cannot move
+歩で相手の駒を取れる,You can take the opponent's piece with pawn
+駒の力が届くマスを「利き」と言うと分かる,"You can understand that the square where the power of piece reaches is called ""coverage"""
+敵陣に入ると歩が「と金」に成れると分かる,"When you enter enemy camp, you can see that pawn can become ""promoted pawn"""
+と金は金と同じ動きだと分かる,It turns out that promoted pawn has the same movement as gold
+まっすぐ駆ける「香車」,Running straight “lance”
+香車をまっすぐ走らせる,Run lance straight
+香車を前にまっすぐ動かせる,lance can be moved straight forward
+香車が動けない方向を見分けられる,Can identify the direction in which lance cannot move.
+香車で遠くの駒を取れる,Use lance to get distant piece
+敵陣に入ると香車が「成香」に成れると分かる,"When you enter enemy camp, you will see that lance can become ""Nari lance""."
+成香は金と同じ動きだと分かる,I understand that Sei lance has the same movement as gold.
+飛び越えて進む「桂馬」,“knight” jumps over and advances
+桂馬を跳ばす,Jump knight
+桂馬を正しく跳ばせる,Make knight jump correctly
+桂馬が動けない方向を見分けられる,Can tell which direction knight cannot move.
+桂馬が駒を飛び越えられると知っている,I know that knight can surpass piece
+敵陣に入ると桂馬が「成桂」に成れると分かる,"When you enter enemy camp, you will see that knight can become ""Nature knight"""
+成桂は金と同じ動きだと分かる,I can see that Sei knight moves the same as gold.
+斜めに切り込む「銀」,Diagonal cut “silver”
+銀を5方向に動かす,Move silver in 5 directions
+銀を5方向に動かせる,silver can be moved in 5 directions
+銀が横と真後ろに動けないと分かる,I can see that silver cannot move to the side or directly behind.
+銀を斜め後ろに引いて逃がせる,Pull silver diagonally back and let it escape
+敵陣に入ると銀が「成銀」に成れると分かる,"When you enter enemy camp, you will see that silver can become ""Silver""."
+成銀は金と同じ動きだと分かる,I understand that silver has the same movement as gold.
+守りの中心「金」,The center of defense “gold”
+金を6方向に動かす,Move gold in 6 directions
+金を6方向に動かせる,gold can be moved in 6 directions
+金が後ろの斜めに動けないと分かる,I can see that gold cannot move diagonally behind me.
+金が斜め前にも進めると分かる,You can see that gold moves diagonally forward as well.
+と金・成香・成桂・成銀が金と同じ動きだと分かる,"You can see that promoted pawn, Sei lance, Sei knight, and Sei silver move the same as gold."
+金は成らないと分かる,I know that gold will not succeed
+斜めを駆ける「角」,“bishop” running diagonally
+角を斜めに走らせる,Run bishop diagonally
+角を斜めに動かせる,bishop can be moved diagonally
+角が縦横に動けないと分かる,It turns out that bishop cannot move vertically or horizontally.
+角で遠くの駒を取れる,Get a distant piece with bishop
+角の前の駒をどけることを「角道を開ける」と言うと分かる,"You can understand how to remove piece in front of bishop by saying ""open bishop diagonal"""
+敵陣に入ると角が「馬」に成れると分かる,"When you enter enemy camp, you will find out that bishop can become a ""horse""."
+馬は角の動きに縦横の1マスが加わると分かる,You can tell that the horse adds one vertical and horizontal square to the bishop movement.
+縦横を制する「飛車」,“rook” controls the vertical and horizontal directions
+飛車を縦横に走らせる,Run rook horizontally and vertically
+飛車を縦横に動かせる,rook can be moved vertically and horizontally
+飛車が斜めに動けないと分かる,It turns out that rook cannot move diagonally.
+飛車を横に回して使える,You can use rook by turning it sideways.
+敵陣に入ると飛車が「龍」に成れると分かる,"When you enter enemy camp, you will find out that rook can become a ""dragon""."
+龍は飛車の動きに斜めの1マスが加わると分かる,The dragon can be recognized by adding one diagonal square to the rook movement.
+守るべき大将「玉」,The general to protect “king”
+玉を1マスずつ逃がす,Let king escape one square at a time
+玉を8方向に動かせる,king can be moved in 8 directions
+玉が1マスしか動けないと分かる,It turns out that king can only move one square.
+玉を安全な場所へ逃がせる,Let king escape to a safe place
+成れるのは歩・香車・桂馬・銀・角・飛車で、金と玉は成らないと分かる,"It turns out that pawn, lance, knight, silver, bishop, and rook can be achieved, but gold and king cannot be achieved."
+相手の駒を取ってみよう,Let's take the opponent's piece
+相手の駒を取る,Take the opponent's piece
+相手の駒を取れる,You can take the opponent's piece
+取れる駒と取れない駒を見分けられる,Can distinguish between piece that can be obtained and piece that cannot be obtained.
+取れる駒が2つあるとき、大きいほうを選んで取れる,"When there are two piece that can be taken, choose the larger one and take it."
+取った駒は持ち駒になる,The taken piece becomes piece in hand
+取った駒を持ち駒にする,Change the taken piece to piece in hand
+持ち駒の場所が分かる,You can find the location of piece in hand
+取った駒が味方になると知っている,I know that the piece I took will become my ally.
+将棋独自のルールだと分かる,shogi I know it's a unique rule.
+持ち駒を盤上に打とう,Hit piece in hand on the board
+持ち駒を打つ,Hit piece in hand
+持ち駒を盤上に打てる,Hit piece in hand on the board
+駒がある場所には打てないと分かる,I know I can't hit where piece is
+狙いを持って打てる,hit with aim
+駒を取る前に確認しよう,Please check before taking piece
+取る前に、取り返されないか見る,"Before you take it, see if it will be taken back."
+取り返されるかどうか確認できる,You can check to see if it will be returned
+損な取り方を避けられる,You can avoid losing money
+安全に取れる駒を選べる,You can choose a piece that can be taken safely
+棋譜で取り返す手を「同」と書くと分かる,"You can find out by writing ""same"" as the move you want to take back with game record."
+敵陣に入ると「成れる」,"If you enter enemy camp, you can ""become"""
+敵陣で駒を成る,enemy camp composes piece
+成れる3つの場合（入る・中で動く・出る）を言える,"Can state the three cases in which it can occur (entering, moving inside, and exiting)"
+敵陣から出るときも成れると知っている,I know that I can become successful even when I leave enemy camp
+金と玉は成れないと分かる,I know that gold and king cannot become one.
+成った駒は自分では表に戻せないと分かる,I realize that I can't put the piece back on my own.
+打った駒は、打った手では成れないと分かる,I realize that the piece I hit cannot be made with the move I hit it with.
+成った駒は、取られると持ち駒になる,The completed piece becomes piece in hand when taken.
+成った駒が取られたときの損得を知る,Know the profit and loss when the completed piece is taken away
+成った駒を取ると、成る前の駒が持ち駒になると分かる,"If you take the piece that formed, you will see that the piece before forming becomes piece in hand"
+と金が取られても損が小さい理由を言える,Can you tell me why the loss is small even if promoted pawn is taken?
+取り返されそうな所へ、と金から行ける,You can go to places where you are likely to be taken back from promoted pawn
+馬と龍を使いこなそう,Master the horse and dragon
+馬と龍の使いどころを知る,Learn how to use horses and dragons
+馬は遠くにも隣にも届くと分かる,I know that horses can reach far away and next door.
+龍は遠くにも斜めの隣にも届くと分かる,I know that dragons can reach far away and diagonally next to each other.
+馬と龍で取れる駒を見つけられる,You can find piece that can be obtained with horses and dragons.
+成るか、成らないか,Will it happen or not?
+成るか成らないかを選ぶ,choose whether to succeed or not
+基本は成った方がよいと分かる,I know it's better to have the basics.
+成らない方がよい場合を知っている,I know when it is better not to
+成りを自分で判断できる,You can judge the outcome yourself
+行き所のない駒に注意しよう,Be careful of piece that has nowhere to go
+動けなくなる場所に駒を置かない,Do not place piece in a place where it cannot move
+歩を打てない段が分かる,You can see the steps where you cannot hit pawn
+桂馬を打てない段が分かる,Understand the steps you can't hit knight
+進むときも成らないと反則になると分かる,I know it will be a foul if I don't move forward.
+玉を狙う手が「王手」,"The move aiming for king is ""check"""
+王手をかける,Apply check
+王手をかけられる,check can be applied
+王手になる場所を見分けられる,You can identify the place to check
+大駒で遠くから王手できる,You can check from a distance with major piece
+王手から逃げる三つの方法,Three ways to escape from check
+逃げる・合駒・取るで王手を受ける,"Run away, join piece, take check"
+玉を逃がして受けられる,You can receive it by letting king escape.
+合駒で受けられる,Available at piece
+王手した駒を取って受けられる,You can receive the piece that you check
+王手を防いでみよう,Let's prevent check
+いちばん得な受けを選ぶ,choose the most profitable one
+王手に自分で対応できる,You can respond to check yourself
+一番得な受けを選べる,You can choose the best deal
+玉が逃げられるマスを数えられる,You can count the squares that king can escape from.
+自分の玉を危険にしない,Don't put your king in danger
+自分の玉を王手にさらさない,Do not expose your king to check
+王手放置が反則だと分かる,check I understand that leaving it unattended is a violation.
+動かせない駒（ピン）が分かる,Understand the piece (pin) that cannot be moved
+安全な手を選べる,choose a safe move
+詰みって何だろう,What is checkmate?
+受け方が3つとも無い王手を知る,Know that there are no three ways to receive check
+詰みの意味が分かる,Understand the meaning of checkmate
+逃げ道が残る王手は詰みでないと分かる,It turns out that check that leaves an escape route is not checkmate
+銀や桂で詰ませられる,Can be checkmate with silver or knight
+頭金を覚えよう,Let's remember the head gold
+頭金で詰ます,The head is stuck with gold
+頭金で詰ませられる,The head is stuffed with gold
+頭金の条件が分かる,Understand the conditions for the head gold
+支えがないと詰まないと知っている,I know that I can't get stuck without support.
+はじめての1手詰,First time in a row
+1手詰を見つける,1 find a clue
+1手詰を自分で見つけられる,1. You can find a clue by yourself.
+違う駒でも詰ませられる,Even a different piece can be packed
+頭金に飛びつかず、取られないか確かめられる,Don't jump at the head gold and make sure it doesn't get taken.
+必至って何だろう,What is inevitable?
+必至をかける,make it inevitable
+必至の意味が分かる,Understand the meaning of inevitable
+頭の一段手前に打って必至にできる,You can make it inevitable by hitting it one step in front of the head.
+と金を作って必至にできる,You can make it inevitable by creating promoted pawn
+詰みとはどういう状態か,What is the status of checkmate?
+受けが残っていないか数える,Count if there are any Uke left.
+詰みかどうかを、受けを数えて確かめられる,You can check whether it is checkmate by counting the ukes.
+1手詰をたくさん解こう,Let's solve as many problems as possible
+1手詰をたくさん解く,1 Solve many puzzles
+基本形の1手詰を自力で解ける,You can solve the basic form on your own
+対局を自分で終わらせられる,You can finish the game yourself
+全部の駒で指してみよう,Let's play at all piece
+全部の駒で最後まで指す,play to the end with all piece
+全部の駒を並べて一局を指しきれる,You can line up all piece and play to one game.
+王手に気づいて受けられる,You can notice and receive check
+同じ筋に歩を二枚置けない「二歩」,"""double pawn"" cannot place two pawn in the same plot"
+二歩を打たない,Do not type double pawn
+二歩を避けて打てる,You can avoid and hit double pawn
+二歩になる筋を見分けられる,You can identify the streaks that become double pawn
+と金は二歩に数えないと知っている,I know that promoted pawn does not count as double pawn
+動けない場所には打てない,You can't hit where you can't move
+動けない段に駒を打たない,Do not hit piece on a stage that cannot move.
+歩と香を打てない段が分かる,Understand the stages where you cannot hit pawn and lance
+駒ごとに違うと分かる,I can see that each piece is different.
+王手を放置してはいけない,Do not leave check unattended
+王手には必ず応じる,Be sure to respond to check
+王手放置が反則負けだと分かる,check You can see that neglecting is a foul and you lose.
+自分から王手されにいかないと分かる,You'll know if you don't go to check yourself
+歩を打って詰ませる「打ち歩詰め」,"""pawn-drop mate"" to checkmate by typing pawn"
+打ち歩詰めを避ける,Avoid pawn-drop mate
+打ち歩詰めが反則だと分かる,It turns out that pawn-drop mate is a violation.
+歩を突いて詰ますのは反則でないと分かる,It turns out that hitting pawn and getting stuck is not a foul.
+別の駒で詰ませられる,Stuck with another piece
+同じ局面が繰り返される「千日手」,"""Senichi-te"" where the same situation is repeated"
+千日手の決まりを知る,Know the rules of Sennichi-te
+千日手の成立条件が言える,I can tell you the conditions for the formation of Sennichi-te.
+連続王手の千日手は負けになると知っている,I know that a thousand days of continuous check will result in a loss.
+王手を続けずに、詰ます手を探せる,You can search for a stuck move without continuing check
+反則と千日手をまとめて確認しよう,Let's check fouls and Sennichi-te together.
+反則を見分ける,identify a foul
+主な反則をすべて言える,I can tell you all the major offenses.
+反則かどうか判定できる,Can determine whether it is a violation
+反則を避けて指せる,Able to avoid foul play
+取れる駒を取ろう,Let's take the piece we can get
+取る前に取り返しを見る,Check back before taking
+駒ごとの動きで、取れる駒を探せる,You can search for piece that can be obtained by moving each piece
+取る前に、取り返されないか確かめられる,"Before you take it, you can make sure it won't be taken back."
+取れる駒が2つあるとき、損をしないほうを選べる,"When there are two piece that can be taken, you can choose the one that does not cause any loss."
+狙われた駒を逃がそう,Let the targeted piece escape
+逃げる先も確かめる,Also check where you are running away to.
+狙われた駒を、取られない場所へ逃がせる,Let the targeted piece escape to a place where it cannot be taken.
+逃げた先が、遠くの駒の線の上でないか確かめられる,You can check whether the destination you ran away to is not on the piece line in the distance.
+敵陣から出ながら成って逃げられる,You can escape while leaving enemy camp
+王手をかけよう、防ごう,"Let's apply check, let's prevent it"
+支えのある王手と二歩を避けた合駒,If you avoid supporting check and double pawn piece
+支えのあるマスに打って、取られない王手をかけられる,"If you hit a square with support, it will not be taken check"
+王手を合駒で防ぐとき、二歩を避けられる,"When preventing check with piece, double pawn can be avoided."
+王手を受けるとき、駒をただで取られない手を選べる,"When receiving check, you can choose a move that does not take piece for free."
+逃げ道を消して詰ませよう,Eliminate and block the escape route
+逃げ道を消して詰ませる,Eliminate and block escape routes
+玉の逃げ道を数えて、頭金で詰ませられる,"Counting the escape routes for king, the head gets stuck in gold"
+桂馬の王手は合駒で防げないと分かる,It turns out that knight's check cannot be prevented by combining piece.
+打ち歩詰めにならない駒で詰ませられる,Stuck with piece that does not become pawn-drop mate
+棋譜の読み方を覚えよう,Learn how to read game record
+棋譜を読む,Read game record
+先手は▲、後手は△と書くと分かる,You can understand by writing Black as ▲ and White as △.
+筋（1〜9）と段（一〜九）でマスを言える,Can say squares using lines (1-9) and steps (1-9)
+「同」が直前に動いたマスだと分かる,"You can see that ""same"" is the square that moved just before."
+序盤・中盤・終盤,"beginning, middle, end"
+一局を序盤・中盤・終盤に分ける,"Divide a game into beginning, middle, and end"
+序盤・中盤・終盤の目的を言える,"Can state the objectives for the beginning, middle, and end."
+居玉のまま戦う危険,The danger of fighting while staying king
+居玉を避けて玉を動かす,Move king while avoiding king
+居玉が危険だと分かる,I know that the king is dangerous.
+玉を動かす方向を選べる,You can choose the direction to move king
+玉を動かす手を指せる,I can play to the move that moves king
+玉を戦場から離そう,Let's take king away from the battlefield
+玉を戦場から離す,Move king away from the battlefield
+玉を端に寄せられる,king is brought to the edge
+戦場がどちらか分かる,I know where the battlefield is
+2手続けて玉を遠ざけられる,Can keep king away in 2 moves in a row
+金と銀で玉を守ろう,Let's protect king with gold and silver
+金と銀で玉を囲う,Surround king with gold and silver
+金銀を玉の近くに寄せられる,goldsilver can be brought near king
+囲いに使う駒が分かる,Understand the piece used for enclosures
+守りに使う銀と、攻めに残す銀を選べる,You can choose silver to use for defense or silver to leave for offense.
+飛車と玉を離してみよう,Let's separate rook and king
+飛車と玉を離す,Release rook and king
+飛車と玉を離す理由が言える,I can tell you the reason why rook and king are separated
+危険な形を見分けられる,Can identify dangerous shapes
+正しい方向へ囲える,move in the right direction
+攻める前に守りを作ろう,Let's defend before attacking
+囲ってから攻める,Surround and then attack
+囲ってから攻める順序が分かる,Understand the order to attack after surrounding
+囲いが未完成のリスクが言える,There is a risk that the enclosure is incomplete.
+状況に応じて判断できる,Can be determined depending on the situation
+飛車先の歩を進めよう,Advance pawn of rook file
+飛車先の歩を伸ばす,Extend pawn of rook file
+飛車先の歩を進められる,You can advance pawn of rook file
+飛車先がどの筋か分かる,I know which line rook file is
+2手続けて伸ばせる,Can stretch 2 moves in a row
+飛車の道を開こう,Let's open the way for rook
+飛車の前を空ける,Leave space in front of rook
+飛車の前を空けられる,You can leave space in front of rook
+飛車の利きを確認できる,You can check the advantage of rook
+塞がっている駒が分かる,I can see which piece is blocked
+飛車先の歩を交換しよう,Let's exchange pawn of rook file
+歩をぶつけて交換する,Hit and exchange pawn
+歩をぶつけられる,Being hit with pawn
+取り合いの手順が分かる,Understand the negotiation procedure
+飛車で取り返せる,You can get it back with rook
+飛車を狭い場所に閉じ込めない,Do not confine rook in a small place
+飛車を広い場所に置く,Place rook in a large place
+飛車を広い場所に置ける,rook can be placed in a large place
+狭い場所の危険が分かる,Understand the dangers of confined spaces
+逃げ道を確保できる,can secure an escape route
+飛車を取られないようにしよう,Let's not get rook taken
+狙われた飛車を逃がす,Let the targeted rook escape
+狙われた飛車を逃がせる,Let the targeted rook escape
+飛車を守る手が選べる,You can choose how to protect rook
+飛車は取られると困る駒だと分かる,I know that rook is a piece that would be in trouble if it was taken.
+角道を開けよう,Open bishop diagonal
+角道を開ける,Open bishop diagonal
+角道を開けられる,Can open bishop diagonal
+どの歩が角道を塞ぐか分かる,Find out which pawn blocks bishop diagonal
+角の利きを確認できる,You can check the advantage of bishop
+盤面を斜めに見渡そう,Look diagonally across the board
+角の利きを斜めにたどる,Follow the bishop advantage diagonally
+角の利きをすべて言える,I can tell you all about the advantages of bishop
+斜めの線で盤を見られる,You can see the board with diagonal lines
+角の弱点が分かる,Understand the weaknesses of bishop
+角の前をふさがない,Do not block the front of bishop
+角道を保てる,bishop diagonal can be maintained
+角の頭の弱さが分かる,I can see the weakness of bishop
+角を活かす駒組みができる,You can make piece combinations that utilize bishop
+角交換の基本,bishop Basics of exchange
+角を交換したあとの隙に気をつける,Be careful of the gap after exchanging bishop
+角交換が、角と角の取り換えだと言える,bishop exchange can be said to be an exchange of bishop and bishop
+交換後に何が大事か言える,I can tell you what is important after the exchange.
+打ち込みの隙を意識できる,Be able to be aware of gaps in typing
+馬を作ってみよう,Let's make a horse
+角を成って馬を作る,Make a horse by making bishop
+角を成って馬にできる,bishop can be made into a horse
+馬の動きが分かる,Understand the horse's movements
+馬の利きで取れる駒を見つけられる,You can find piece that can be obtained depending on the horse's skill.
+角を自分で働かせる,Make bishop work for you
+角を働かせる手を自分で選ぶ,Choose your own moves to use bishop
+角道を開けて、角を働かせられる,You can open bishop diagonal and make bishop work
+角交換のあと、打ち込まれるマスを先に消せる,"bishop After exchanging, you can erase the square that is driven in first."
+角の斜めの線に、大駒を並べない,Do not line up major piece on the diagonal line of bishop
+一枚だけで攻めない,Can't attack with just one piece
+1枚で攻めず、駒を足す,"Don't attack with one piece, add piece"
+単騎の攻めが失敗すると分かる,You will know when a single cavalry attack fails.
+攻めに参加していない駒を見つけられる,You can find piece that is not participating in the attack.
+駒を足して攻められる,You can attack by adding piece
+攻め駒を集めよう,Collect attack piece
+狙う地点に攻め駒を集める,Attack the target location and collect piece
+攻め駒を集められる,You can collect attack piece
+狙う地点を決められる,You can decide where to aim
+持ち駒を攻めに使える,piece in hand can be used offensively
+守り駒を残そう,Let's leave protection piece
+守りの駒を残して攻める,Leave the defensive piece behind and attack.
+守り駒を攻めに使わない,Do not use defense piece for offense
+玉のまわりの駒を数えられる,Can count piece around king
+持ち駒を攻めに回せる,piece in hand can be used offensively
+駒の利きを重ねよう,Let's increase the benefits of piece
+利きを重ねる,gain advantage
+利きが重なる地点が分かる,Understand where the benefits overlap
+重ねると強い理由が言える,"If you repeat it, you can say a strong reason."
+重ねる手を指せる,I can play out the moves that overlap
+飛車・角・銀を連携させよう,"Let's link rook, bishop, and silver"
+大駒と銀で一緒に攻める,Attack together with major piece and silver
+大駒と小駒を連携できる,major piece and minor piece can be linked
+攻めの形が作れる,You can create an offensive shape
+役割の違いが分かる,Understand the difference in roles
+馬と龍を活かそう,Let's make the most of horses and dragons
+馬と龍を使い分ける,Use horses and dragons differently
+馬と龍の役割の違いが言える,I can tell the difference between the roles of horses and dragons.
+龍で敵陣を荒らせる,Destroy enemy camp with a dragon
+馬を守りに活かせる,Use horses for protection
+駒にはそれぞれ価値がある,piece each has value
+駒の価値を比べる,Compare the value of piece
+駒の価値の目安が言える,I can tell you the value of piece
+価値を比べて判断できる,You can compare and judge the value
+価値が絶対でないと分かる,I understand that value is not absolute.
+ただで駒を取られない,I can't take piece for free.
+駒をただで取られない,piece cannot be taken for free
+取られたら取り返せる,"If you take it, you can get it back"
+ただ取りされる駒に気づける,Be aware of the piece that is just taken away
+守る手を選べる,You can choose how to protect
+取り合いの先を考えよう,Let's think beyond the negotiations
+取り合いの先を数える,Count the odds ahead
+取り合いの結果を数えられる,You can count the results of the fight.
+損な取り合いを避けられる,You can avoid a losing battle
+2手先まで読める,Can read up to 2 moves ahead
+得する交換・損する交換,Exchange for gain/exchange for loss
+得する交換を選ぶ,Choose a profitable exchange
+得な交換を選べる,Choose a profitable exchange
+損な交換を避けられる,You can avoid a bad exchange.
+価値差を意識できる,Be aware of value differences
+駒得しても油断しない,Don't let your guard down even with material gain
+駒得しても詰みまで指す,material gain plays to checkmate
+駒得は勝ちではないと分かる,It turns out that material gain is not a win.
+終盤は速さが大事と分かる,I understand that speed is important in the final stages.
+詰みまで指しきれる,Can reach checkmate
+相手の最後の手を見る,look at your opponent's last move
+相手の最後の手の狙いを考える,Think about the aim of your opponent's last move.
+相手の手の意図が読める,Can read the intentions of the other person's moves
+何が変わったか確認できる,You can check what has changed
+相手の狙いに備えられる,Be prepared for your opponent's intentions
+次に取られる駒を探そう,Let's look for the next piece to be taken
+次に取られる駒を探す,Find the next piece to be taken
+狙われている駒を見つけられる,You can find the piece that is being targeted.
+相手の利きを確認できる,You can check the opponent's advantage
+王手と両取りに注意しよう,Be careful of check and double-take.
+両取りをかけられないようにする,Avoid being double-crossed
+両取りの形が分かる,I can understand the shape of the ryodori.
+両取りを事前に避けられる,You can avoid double take in advance.
+桂馬の両取りに注意できる,You can be careful about taking both knight
+相手が攻めたい場所を探そう,Find where your opponent wants to attack
+相手が攻めたい場所を探す,Find the place your opponent wants to attack
+相手の狙う地点が分かる,Know where your opponent is aiming
+自陣の弱点を見つけられる,You can find weaknesses in your camp
+利きと守りの数で、狙われる地点を見つけられる,You can find the target point by the number of advantages and defenses.
+自分の手を指す前に一度確認,Check once before playing your move
+指す前に3つ確かめる,Check three things before playing
+着手前の3点確認ができる,You can check 3 points before starting
+危ない手を避けられる,Avoid dangerous moves
+相手玉に近づこう,Let's get closer to the opponent king
+攻め駒を相手玉に近づける,Bring the attack piece closer to the opponent king
+攻め駒を玉に近づけられる,Attack piece can be brought closer to king
+大駒を成り込める,Become major piece
+寄せの方向が分かる,Know the direction of moving
+王手だけを続けない,Don't just continue with check
+無意味な王手を避けられる,You can avoid meaningless check
+逃げ道を消す発想が分かる,I understand the idea of eliminating escape routes.
+持ち駒を大事にできる,You can take care of piece in hand
+逃げ道を減らそう,Reduce escape routes
+逃げ道を数えて減らす,Count and reduce escape routes
+玉の逃げ道を数えられる,king's escape routes can be counted.
+逃げ道を塞ぐ手を選べる,You can choose to block your escape route
+塞いでから詰ませられる,blocked and then jammed
+頭金で詰ませよう,Let's checkmate the head with gold
+金で詰ませられる,Filled with gold
+金が詰みに向く理由が言える,I can tell you why gold is suitable for checkmate
+違う形でも詰ませられる,Can be packed in different shapes
+基本の1手詰を解こう,Let's solve the basic problem
+基本の1手詰を解く,Solve the basic problem
+1手詰を自力で解ける,Can solve one problem on his own
+複数の詰み形を知っている,Know multiple checkmate forms
+詰みを探す順序が分かる,Understand the order in which to search for checkmate
+序盤を指してみよう,Let's play to the beginning
+序盤の手順を指す,refers to the initial steps
+序盤の手順を指せる,Can play out the initial steps
+大駒の道を開けられる,You can open the way to major piece
+玉を囲いに向かわせられる,king is forced to go to the enclosure.
+中盤の戦いを体験しよう,Experience mid-game battles
+中盤で駒を交換する,Exchange piece in the middle
+歩をぶつけて交換できる,Can be exchanged by hitting pawn
+取り返しができる,can be taken back
+持ち駒を得られる,You can get piece in hand
+終盤を勝ち切ろう,Let's win the final stage
+終盤で寄せきる,Can be completed at the end
+逃げ道を消せる,Eliminate escape routes
+ガイド付きCPU戦,Guided CPU battles
+ガイドに沿って一局指す,play along the guide
+一局を最後まで指せる,Able to play a game to the end
+目標を意識して指せる,Able to play with a goal in mind
+はじめての感想戦,First impression battle
+指した一局を振り返る,Look back at the game you played to
+自分の対局を振り返れる,You can look back on your matches
+次の目標を持てる,have the next goal
+一局を指してみよう・修了対局,Let's play at one game/Complete game
+さくらと一局指しきる,Finish the game with Sakura
+一局を通して指しきれる,I can play it out in one game
+ここまでの力を確かめよう（確認テスト）,Let's check the power so far (confirmation test)
+ここまでの基本を確かめる,Check the basics so far
+玉を囲う手を自分で選べる,You can choose your own moves to surround king
+相手の狙いに気づいて受けられる,Be aware of the other person's intentions and accept them
+取り合いを数えてから取れる,You can take it after counting the deals.
+駒の多い局面でも詰みを見つけられる,You can find checkmate even in situations where there are many piece
+次は戦い方を選ぼう,"Next, choose how to fight."
+居飛車と振り飛車の違いを知る,Know the difference between ROOK and ROOK
+居飛車と振り飛車の違いを説明できる,I can explain the difference between ROOK and ROOK.
+飛車の位置から玉を囲う方向を決められる,You can decide the direction to surround king from the position of rook
+今は何をする時間？,What time do you have now?
+今どの段階かを見る,See what stage you are at now
+局面を見て段階が分かる,Understand the stages by looking at the situation
+段階ごとの目的が言える,Can state the purpose of each step
+今すべきことを選べる,You can choose what to do now
+囲いを自分で組む,build a fence yourself
+玉を囲う手を自分で選ぶ,Choose your own moves to surround king
+戦いが始まる前に、玉を飛車から離せる,You can separate king from rook before the battle begins.
+囲う手と攻める手の順番を選べる,You can choose the order of surrounding and attacking moves.
+飛車を自分で働かせる,Make rook work for you
+飛車を働かせる手を自分で選ぶ,Choose your own way to use rook
+飛車先の歩を伸ばして交換できる,You can extend and exchange pawn of rook file
+飛車を取られる場所に出ない,Don't go to places where rook will be taken
+狙われた飛車を、閉じ込められない場所へ逃がせる,Let the targeted rook escape to a place where he cannot be trapped.
+囲って、角道を開けて一局,"Surround it, open bishop diagonal and play one game."
+囲って、大駒を通して一局指す,Enclose and play at one play through major piece
+囲ってから戦える,You can fight after surrounding it.
+飛車先・角道を開けて駒を使える,Open rook file/bishop diagonal and use piece
+大駒をただで渡さずに指しきれる,You can play out major piece without giving it away for free.
+駒の協力を自分で選ぶ,Choose your own cooperation with piece
+攻め駒を集める手を自分で選ぶ,Choose your own move to collect attack piece
+1枚で突っこまない,Don't stick with just one piece
+攻める地点の攻め駒と守り駒を数えられる,You can count the attack piece and defense piece of the attacking point.
+数で上回ったら突破できる,"If you outnumber them, you can break through."
+序編,Prologue
+あなたの将棋を見つけよう,Find your shogi
+第1編,Part 1
+駒とルールを覚えよう,Let's remember piece and the rules
+第2編,Part 2
+小さな勝負に挑もう,Let's take on a small battle
+第3編,Part 3
+一局を指す基本を身につけよう,Learn the basics of playing one game
+第4編,Part 4
+戦い方の基本を知ろう,Learn the basics of how to fight
+第5編,Part 5
+自分の戦法を身につけよう,Learn your own tactics
+第6編,Part 6
+自分の囲いを身につけよう,Take charge of your surroundings
+第7編,Part 7
+中盤の技を磨こう,Improve your midfield skills
+第8編,Part 8
+読みと終盤力を鍛えよう,Train your reading and final stage skills
+第9編,Part 9
+初段前の判断力を身につけよう,Acquire decision-making skills before entering the first stage
+第10編,Part 10
+実戦力と弱点克服を進めよう,Let's improve our practical strength and overcome our weaknesses.
+第11編,Part 11
+初段への挑戦,Challenge to Shodan
+今日の修行は{minutes}分です。前回覚えたことを復習しましょう。,Today's training is {minutes} minutes. Let's review what we learned last time.
+猫宮さくら,Nekomiya Sakura
+今日の修行は{minutes}分,Today's training is {minutes}
+待ってたよ！ 前に覚えたこと、一緒におさらいしよう！,I've been waiting! Let's review what we learned before together!
+今日も少しだけ、将棋の修行をしませんか？,Would you like to practice shogi for a little bit today?
+今日も一局どう？,How's it going today?
+お店で待ってるね。少しだけでも、一緒に将棋を指そうよ！,"I'll be waiting at the store. Let's play out shogi together, even if just for a moment!"
+復習の時間です。覚えた問題を{dueCount}問、確かめましょう。,It's time for a review. Check the {dueCount} questions you have memorized.
+復習が{dueCount}問あるよ,There are {dueCount} questions to review.
+忘れちゃう前に確かめておこう！ 私も一緒に解くからね。,Check it out before you forget! I'll figure it out with you too.
+前回の続きから、3分で再開できます。,You can resume from where you left off in 3 minutes.
+久しぶりに会いたいな,I want to see you for the first time in a while
+前回の続きから、3分で再開できるよ。また一緒にがんばろう！,You can resume from where you left off in 3 minutes. Let's do our best together again!
+聖夜杯開幕,Holy Night Cup Opening
+『優勝したら、特別なケーキがもらえちゃうよ！』。さくらからの招待状で、常連たちが集まる「棋桜聖夜杯」の日がやってくる。,"“If you win, you will receive a special cake! ”. With an invitation from Sakura, the day for the Kizakura Seiya Cup, where the regulars gather, arrives."
+独り占め宣言,monopoly declaration
+ケーキを独り占めしようと、闘志を燃やすみくり。皆で分け合おうと言うソフィアの声は、届くのか。,"Mikuri's fighting spirit burns as she tries to keep the cake all to herself. Will Sophia's voice, telling everyone to share it, be heard?"
+決勝の席,final seat
+みくりの前に立ちはだかるのは、宵月。そしてこちらの準決勝の相手は、ソフィア。決勝の席に着くのは、誰か。,Standing in front of Mikuri is Yozuki. And my opponent in the semi-finals is Sophia. Who will take the final seat?
+優勝景品,winning prize
+「見届けよ。理が――何処へ至るかを」。みくりとの決勝戦。その先に待つ特別なケーキの正体は――。,"""Let's see. Where the truth will lead us."" The final match against Mikuri. The true identity of the special cake that awaits you is..."
+特別なケーキ,special cake
+皆の手で仕上げた特大ケーキ。独り占めを誓っていたみくりが、最後に下した決断とは。,"An oversized cake made by everyone. Mikuri, who had vowed to keep it all to herself, finally made the decision."
+クリスマス,christmas
+聖夜を彩る、クリスマス仕立ての縁取り。宿舎で設定することでアイコンフレームを変更できる。,Christmas-style border to decorate the holy night. You can change the icon frame by setting it in your dorm.
