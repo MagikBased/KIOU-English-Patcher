@@ -12,6 +12,12 @@ SPRITE_NAME = re.compile(r'<sprite\s+name="([^"]+)"\s*>', re.IGNORECASE)
 
 
 class TranslationSafetyTests(unittest.TestCase):
+    def test_match_start_sprite_names_are_not_translation_sources(self) -> None:
+        reserved = {"対", "局", "開", "始"}
+        with (ROOT / "translations/remote_ui.csv").open(encoding="utf-8-sig", newline="") as handle:
+            translated = {row.get("source", "") for row in csv.DictReader(handle)}
+        self.assertTrue(reserved.isdisjoint(translated))
+
     def test_japanese_sprite_asset_names_are_never_translated(self) -> None:
         for relative in ["translations/local_ui.csv", "translations/remote_ui.csv"]:
             with (ROOT / relative).open(encoding="utf-8-sig", newline="") as handle:
