@@ -13,6 +13,12 @@ from typing import Any
 import UnityPy
 
 
+# These values are consumed by gameplay code and sent to the server.  They look
+# like display text, but translating them makes story CPU-match requests fail
+# server validation.  Visible speaker names elsewhere remain translatable.
+PROTECTED_COMMAND_ARGS = {("CPU_MATCH", "opponentName")}
+
+
 def load_translations(path: Path) -> dict[str, str]:
     with path.open("r", encoding="utf-8", newline="") as fp:
         reader = csv.DictReader(fp)
@@ -28,7 +34,23 @@ def load_translations(path: Path) -> dict[str, str]:
         return translations
 
 
-def replace_strings(value: Any, translations: dict[str, str]) -> tuple[Any, int]:
+def protected_original(value: str, translations: dict[str, str]) -> str:
+    """Return the most likely original for a previously translated control value."""
+    if value in translations:
+        return value
+    candidates = [source for source, target in translations.items() if target == value]
+    if not candidates:
+        return value
+    # Internal identifiers conventionally use the compact spelling when the
+    # translation table contains both display (spaced) and compact variants.
+    return min(candidates, key=lambda source: (sum(char.isspace() for char in source), len(source)))
+
+
+def replace_strings(
+    value: Any,
+    translations: dict[str, str],
+    command_name: str | None = None,
+) -> tuple[Any, int]:
     if isinstance(value, str):
         target = translations.get(value)
         if target is None:
@@ -37,13 +59,27 @@ def replace_strings(value: Any, translations: dict[str, str]) -> tuple[Any, int]
     if isinstance(value, list):
         total = 0
         for index, child in enumerate(value):
-            value[index], count = replace_strings(child, translations)
+            value[index], count = replace_strings(child, translations, command_name)
             total += count
         return value, total
     if isinstance(value, dict):
+        current_command = value.get("CommandName", command_name)
+        arg_key = value.get("Key")
+        arg_value = value.get("Value")
+        if (
+            isinstance(current_command, str)
+            and isinstance(arg_key, str)
+            and isinstance(arg_value, str)
+            and (current_command, arg_key) in PROTECTED_COMMAND_ARGS
+        ):
+            original = protected_original(arg_value, translations)
+            if original != arg_value:
+                value["Value"] = original
+                return value, 1
+            return value, 0
         total = 0
         for key, child in list(value.items()):
-            value[key], count = replace_strings(child, translations)
+            value[key], count = replace_strings(child, translations, current_command)
             total += count
         return value, total
     return value, 0

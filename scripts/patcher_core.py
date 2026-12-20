@@ -54,7 +54,7 @@ MASTERDATA_BUNDLE_NAME = "remote_assets__project_masterdata_runtimemasterdata.bu
 VOICE_CATALOG_BUNDLE_NAME = "remote_assets__project_sound_generated_voice_catalog_g.bundle"
 VOICE_CATALOG_BUNDLE_PREFIX = "remote_assets__project_sound_generated_voice_catalog_"
 STEAM_APP_ID = "4257900"
-PATCHER_VERSION = "0.1.11"
+PATCHER_VERSION = "0.1.12"
 PATCH_DATA_INDEX_URL = (
     "https://github.com/MagikBased/KIOU-English-Patcher/"
     "releases/latest/download/patch-data-index.json"

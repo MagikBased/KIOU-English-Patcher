@@ -34,6 +34,9 @@ jobs:
       - name: Compile Python scripts
         run: python -m compileall -q scripts
 
+      - name: Run unit tests
+        run: python -m unittest discover -s tests
+
       - name: Validate shell scripts
         shell: bash
         run: |
