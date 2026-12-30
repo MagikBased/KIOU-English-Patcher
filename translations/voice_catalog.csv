@@ -6465,3 +6465,332 @@ skin_voice_50001_614,鍛えた理は裏切らぬ。其方の歩み、確かめ�
 skin_voice_50001_615,フリルは要らぬのか？　……勿体無い,You need no frills? ...What a waste.
 skin_voice_50001_616,翠よ。励むのは良い。だが、休むことも理の内だ,"Sui, diligence is good. But rest, too, is part of the order."
 skin_voice_50001_701,見よ、其方。赤衣の翁より、我への供物が届いた,Behold. The red-clad elder has sent me an offering.
+voice_019_001,"妾は十二神が一柱、ムムじゃ。
+……ふぁ〜。
+眠いのぅ……おぬし、ふかふかのお布団を用意してくれぬか？","I am Mumu, one of the Twelve Deities. Yaaawn... So sleepy. Would you lay out a nice fluffy futon for me?"
+voice_019_002,さて、戦の時じゃな。,"Well then, time for battle."
+voice_019_003,妾の首を獲れると思うたか？ゆくぞ。,You thought you could take my head? Here I come.
+voice_019_004,ほう……神を謀るとは、覚悟はできておるな？,Oh? You dare deceive a deity? I hope you're ready.
+voice_019_005,ふぁ〜……寝る。,Yaaawn... Back to sleep.
+voice_019_006,勝ちじゃな。メメ〜、布団を持ってくるがよい。,"Victory is mine. Meme, fetch my bedding."
+voice_019_007,今日はメメを枕にして寝ようかの。,I think I'll use Meme as my pillow today.
+voice_019_008,神の前に、ひれ伏すがよいわ。,Bow before your deity.
+voice_019_009,"むにゃむにゃ。んむ？おぬしか。
+妾はまだ寝たりぬから……しばし待っておれ。すぴー。","Mmm... Oh, it's you. I'm not done sleeping yet. Wait a little... Zzz..."
+voice_019_010,"おお、おぬしか。
+ほれ、こっちへ来い。妾とおぬしで、のんびりと過ごすとしよう。","Ah, there you are. Come closer. Let's take it easy, just the two of us."
+voice_019_011,"オススメの戦法？
+ふぁ〜、四間飛車じゃな。
+美濃囲いは数手で組めるうえに、なかなか崩れぬ。
+穴熊？あれは手間がかかりすぎて、組んでおるうちに眠くなるわ。",My favorite opening? Yaaawn... Fourth File Rook. A Mino castle takes only a few moves and holds up well. Anaguma? Too much work. I'd fall asleep building it.
+voice_019_012,"メメか？こやつはただの羊ではない。
+妾の極上の枕であり、有能な世話係じゃ。
+おぬしもメメを見習って、妾の世話を焼くがよい。","Meme? No ordinary sheep, that one. A superb pillow and a capable attendant. Follow Meme's example and pamper me a little."
+voice_019_013,"妾はあそこの神社の十二神が一柱じゃ。
+他の奴ら？さぁの。
+妾は寝るのに忙しいゆえ、あやつらに構っておれん。",I'm one of that shrine's Twelve Deities. The others? Who knows? I'm far too busy sleeping to bother with them.
+voice_019_014,"眠る妾を見かけても、決して起こさぬことじゃな。
+寝ぼけて、おぬしを叩きのめしてしまうかもしれんからのう。",Never wake me if you find me asleep. I might thrash you before I'm fully awake.
+voice_019_015,"おぬし、妾をただの怠け者だと思っておるじゃろ。
+これでも昔は、神らしいこともしておったのだぞ。
+例えば……ふぁ〜、面倒じゃから思い出すのはやめじゃ。","You think I'm just lazy, don't you? I used to do all sorts of divine deeds. For instance... Yaaawn. Too much trouble to remember."
+voice_019_016,"妾が好むのは、美味い酒と、ふかふかのお布団と、メメと……。
+特別に、おぬしも入れてやろう。感謝するがよい。","I like fine sake, fluffy bedding, Meme and... Oh, I'll make an exception and add you to the list. Be grateful."
+voice_019_017,"ほれ、遠慮せずにちこう寄るのじゃ。
+妾の髪を梳かし、肩を揉む権利を特別に与えようぞ。
+おぬしだけに授けた大役じゃ、しかと励むのじゃぞ。",Come closer. I grant you the privilege of brushing my hair and rubbing my shoulders. I entrust this duty to you alone. Do it well.
+voice_019_018,"永遠などという大げさな言葉は好かんが、おぬしとメメとなら、ずっと一緒にいるのも悪くないのう。
+これからも妾のそばにおるのじゃぞ。","I don't care for grand words like eternity, but forever with you and Meme sounds rather nice. Stay by my side, won't you?"
+voice_019_019,貢物はしかと受け取ろう。,I accept your offering.
+voice_019_020,妾の心をここまで満たすとは……愛いやつじゃ、褒美を遣わすぞ。,You've made me so happy... What a dear you are. You deserve a reward.
+voice_019_021,"ふぁ〜……。おぬし、今日も来たのか？
+物好きな奴じゃのう。",Yaaawn... You came again today? What a curious one you are.
+voice_019_022,"ふぁ〜あ……毎日来るなら今日から妾の世話係に任命じゃ。
+大いに励むとよい。","Yaaawn... If you're coming every day, I hereby appoint you my attendant. Work hard now."
+voice_019_023,"最初の頃より妾のお世話の手際が良くなったのう。
+引き続き、妾に尽くすがよい。",You've gotten much better at looking after me. Keep up the good work.
+voice_019_024,"妾の言いつけに文句も言わず従う姿勢、なかなかに殊勝じゃな。
+妾の専属世話係として合格点を遣わそう。",You obey without a word of complaint. Admirable! You pass the test for my personal attendant.
+voice_019_025,"日頃のおぬしの奉仕に免じ、そろそろ褒美を与えてやらねばな。
+ありがたく受け取り、さらに励むのじゃぞ。",It's high time I rewarded your faithful service. Accept this with gratitude and keep up the good work.
+voice_019_026,"今日からおぬしは妾の弟子じゃ。
+弟子のおぬしが側にいてくれれば、悠久の時も退屈せずに過ごせそうじゃからの。
+これからもずっと妾とメメと共に、楽しく暮らそうぞ。","From today, you're my disciple. With you beside me, even eternity should never grow dull. Let's enjoy our days together, you, Meme and I."
+voice_019_027,王手じゃ。,Check.
+voice_019_028,伏兵を置く。,I'll set an ambush.
+voice_019_029,詰みじゃ,Checkmate.
+voice_019_030,妾が……敗北じゃと？,I... lost?
+voice_019_031,引き分けかのぅ,"A draw, is it?"
+voice_019_032,時が尽きたか……。,Out of time...
+voice_019_033,首が見えてきたのう。,Your king is in sight.
+voice_019_034,成りじゃ,Promote!
+voice_019_035,押されておるか。だが、戦はまだ終わっておらぬ。,"I'm on the defensive, but the battle isn't over yet."
+voice_019_036,首まであと一歩……逃がさぬ。,One step from your king... No escape.
+voice_019_037,まだじゃ……妾の首は、まだ落ちておらぬ。,Not yet... My head is still on my shoulders.
+voice_019_038,狩りの時間じゃ。,Time for the hunt.
+voice_019_039,金矢倉,Gold Yagura
+voice_019_040,銀矢倉,Silver Yagura
+voice_019_041,片矢倉,Half Yagura
+voice_019_042,菊水矢倉,Kikusui Yagura
+voice_019_043,菱矢倉,Hishi Yagura
+voice_019_044,土居矢倉,Doi Yagura
+voice_019_045,総矢倉,Full Yagura
+voice_019_046,銀立ち矢倉,Standing Silver Yagura
+voice_019_047,矢倉穴熊,Yagura Anaguma
+voice_019_048,カブト囲い,Helmet Castle
+voice_019_049,右矢倉,Right Yagura
+voice_019_050,雁木囲い,Gangi Castle
+voice_019_051,居飛車穴熊,Static Rook Anaguma
+voice_019_052,居飛穴音無しの構え,Silent Static Rook Anaguma
+voice_019_053,松尾流穴熊,Matsuo Anaguma
+voice_019_054,銀冠穴熊,Silver Crown Anaguma
+voice_019_055,左美濃,Left Mino
+voice_019_056,天守閣美濃,Castle Tower Mino
+voice_019_057,カニ囲い,Crab Castle
+voice_019_058,早囲い,Quick Castle
+voice_019_059,中住まい,Central House
+voice_019_060,中原囲い,Nakahara Castle
+voice_019_061,elmo囲い,elmo Castle
+voice_019_062,美濃囲い,Mino Castle
+voice_019_063,片美濃囲い,Half Mino
+voice_019_064,高美濃囲い,High Mino
+voice_019_065,木村美濃,Kimura Mino
+voice_019_066,金美濃,Gold Mino
+voice_019_067,銀美濃,Silver Mino
+voice_019_068,ダイヤモンド美濃,Diamond Mino
+voice_019_069,ちょんまげ美濃,Topknot Mino
+voice_019_070,大山美濃,Oyama Mino
+voice_019_071,ずれ美濃,Offset Mino
+voice_019_072,坊主美濃,Monk Mino
+voice_019_073,升田美濃,Masuda Mino
+voice_019_074,プラチナ美濃,Platinum Mino
+voice_019_075,四枚美濃,Four-Piece Mino
+voice_019_076,美濃熊囲い,Mino Anaguma
+voice_019_077,振り飛車穴熊,Ranging Rook Anaguma
+voice_019_078,銀冠,Silver Crown
+voice_019_079,端玉銀冠,Edge King Silver Crown
+voice_019_080,金冠,Gold Crown
+voice_019_081,金盾囲い,Gold Shield Castle
+voice_019_082,金無双,Gold Peerless
+voice_019_083,アヒル囲い,Duck Castle
+voice_019_085,いちご囲い,Strawberry Castle
+voice_019_086,大隅囲い,Osumi Castle
+voice_019_087,空中楼閣,Castle in the Air
+voice_019_088,串カツ囲い,Kushikatsu Castle
+voice_019_089,裾固め,Hem Fortification
+voice_019_090,箱入り娘,Boxed-In Daughter
+voice_019_091,舟囲い,Boat Castle
+voice_019_092,ビッグ４,Big Four
+voice_019_093,ボナンザ囲い,Bonanza Castle
+voice_019_094,ミレニアム囲い,Millennium Castle
+voice_019_095,無敵囲い,Invincible Castle
+voice_019_096,相掛かり,Double Wing Attack
+voice_019_097,相掛かり棒銀,Double Wing Climbing Silver
+voice_019_098,飯島流相掛かり引き角,Iijima Double Wing Retreating Bishop
+voice_019_099,中原流相掛かり,Nakahara Double Wing Attack
+voice_019_100,ひねり飛車,Twisting Rook
+voice_019_10032,久方ぶりに、本気を出すとしよう。,It's been ages since I played at full strength.
+voice_019_10033,ふぁ〜……。集中しすぎたかの。,Yaaawn... Did I focus too hard?
+voice_019_101,塚田スペシャル,Tsukada Special
+voice_019_102,UFO銀,UFO Silver
+voice_019_103,横歩取り,Side Pawn Picker
+voice_019_104,相横歩取り,Double Side Pawn Picker
+voice_019_105,青野流,Aono Style
+voice_019_106,８五飛車,8-5 Rook
+voice_019_107,４五角戦法,4-5 Bishop Strategy
+voice_019_108,勇気流,Yuki Style
+voice_019_109,竹部スペシャル,Takebe Special
+voice_019_110,２三歩戦法,2-3 Pawn Strategy
+voice_019_111,３三角型空中戦法,3-3 Bishop Aerial Strategy
+voice_019_112,３三桂戦法,3-3 Knight Strategy
+voice_019_113,角換わり,Bishop Exchange
+voice_019_114,腰掛け銀,Reclining Silver
+voice_019_115,角換わり棒銀,Bishop Exchange Climbing Silver
+voice_019_116,角換わり右玉,Bishop Exchange Right King
+voice_019_117,一手損角換わり,Tempo-Loss Bishop Exchange
+voice_019_118,木村定跡,Kimura Joseki
+voice_019_119,阿久津流急戦矢倉,Akutsu Rapid Yagura
+voice_019_120,中原流急戦矢倉,Nakahara Rapid Yagura
+voice_019_121,米長流急戦矢倉,Yonenaga Rapid Yagura
+voice_019_122,矢倉棒銀,Yagura Climbing Silver
+voice_019_123,脇システム,Waki System
+voice_019_124,森下システム,Morishita System
+voice_019_125,３七銀戦法,3-7 Silver Strategy
+voice_019_126,四手角,Four-Move Bishop
+voice_019_127,ウソ矢倉,Fake Yagura
+voice_019_128,左美濃急戦,Left Mino Rapid Attack
+voice_019_129,居角左美濃急戦,Unmoved Bishop Left Mino Rapid Attack
+voice_019_130,忍者銀,Ninja Silver
+voice_019_131,新型雁木,Modern Gangi
+voice_019_132,ツノ銀雁木,Horned Silver Gangi
+voice_019_133,対振り飛車持久戦,Slow Game vs Ranging Rook
+voice_019_134,飯島流引き角戦法,Iijima Retreating Bishop Strategy
+voice_019_135,鷺宮定跡,Saginomiya Joseki
+voice_019_136,４六銀左急戦,4-6 Left Silver Rapid Attack
+voice_019_137,４六銀右急戦,4-6 Right Silver Rapid Attack
+voice_019_138,４五歩早仕掛け,4-5 Pawn Quick Attack
+voice_019_139,山田定跡,Yamada Joseki
+voice_019_140,エルモ急戦,elmo Rapid Attack
+voice_019_141,へなちょこ急戦,Henachoko Rapid Attack
+voice_019_142,玉頭位取り,King-Head Vanguard Pawn
+voice_019_143,５筋位取り,５th File Vanguard Pawn
+voice_019_144,５七金戦法,5-7 Gold Strategy
+voice_019_145,超急戦,Ultra-Rapid Attack
+voice_019_146,超速,Super Speed
+voice_019_147,丸山ワクチン,Maruyama Vaccine
+voice_019_148,棒金,Climbing Gold
+voice_019_149,棒銀,Climbing Silver
+voice_019_150,原始棒銀,Primitive Climbing Silver
+voice_019_151,早繰り銀,Rapid Advancing Silver
+voice_019_152,右四間飛車,Right Fourth File Rook
+voice_019_153,右四間飛車急戦,Right Fourth File Rook Rapid Attack
+voice_019_154,右四間飛車左美濃,Right Fourth File Rook Left Mino
+voice_019_155,袖飛車,Sleeve Rook
+voice_019_156,羽生式袖飛車,Habu-Style Sleeve Rook
+voice_019_157,加藤流袖飛車,Kato-Style Sleeve Rook
+voice_019_158,中原飛車,Nakahara Rook
+voice_019_159,地下鉄飛車,Underground Rook
+voice_019_160,腰掛け銀,Reclining Silver
+voice_019_161,腰掛け金,Reclining Gold
+voice_019_162,雀刺し,Spearing the Sparrow
+voice_019_163,鳥刺し,Bird Spearing
+voice_019_164,鎖鎌銀,Kusarigama Silver
+voice_019_165,ポンポン桂,Popping Knights
+voice_019_166,新米長玉,New Yonenaga King
+voice_019_167,四間飛車,Fourth File Rook
+voice_019_168,角道オープン四間飛車,Open Bishop Path Fourth File Rook
+voice_019_169,藤井システム,Fujii System
+voice_019_170,はく式四間飛車,Haku-Style Fourth File Rook
+voice_019_171,魔界四間飛車,Demon World Fourth File Rook
+voice_019_172,耀龍四間飛車,Yoryu Fourth File Rook
+voice_019_173,立石流,Tateishi Style
+voice_019_174,錆刀戦法,Rusty Sword Strategy
+voice_019_175,レグスペ,Leg Special
+voice_019_176,三間飛車,Third File Rook
+voice_019_177,石田流,Ishida Style
+voice_019_178,石田流本組み,Ishida Main Formation
+voice_019_179,新石田流,New Ishida Style
+voice_019_180,早石田,Quick Ishida
+voice_019_181,升田式石田流,Masuda-Style Ishida
+voice_019_182,楠本式石田流,Kusumoto-Style Ishida
+voice_019_183,ムリヤリ早石田,Forced Quick Ishida
+voice_019_184,４→３戦法,４ to ３ Strategy
+voice_019_185,菅井流三間飛車,Sugai-Style Third File Rook
+voice_019_186,菅井流ゴキゲン三間飛車,Sugai Cheerful Third File Rook
+voice_019_187,トマホーク,Tomahawk
+voice_019_188,中田功ＸＰ,Isao Nakata XP
+voice_019_189,７八飛戦法,7-8 Rook Strategy
+voice_019_190,カナケンシステム,Kanaken System
+voice_019_191,３二飛戦法,Rook to 3-2
+voice_019_192,つくつくぼうし戦法,Tsukutsukuboshi Strategy
+voice_019_193,真部流,Manabe Style
+voice_019_194,中飛車,Central Rook
+voice_019_195,ゴキゲン中飛車,Cheerful Central Rook
+voice_019_196,先手中飛車,Sente Central Rook
+voice_019_197,原始中飛車,Primitive Central Rook
+voice_019_198,ツノ銀中飛車,Horned Silver Central Rook
+voice_019_199,英ちゃん流中飛車,Ei-chan Central Rook
+voice_019_200,中飛車左穴熊,Central Rook Left Anaguma
+voice_019_201,遠山流,Toyama Style
+voice_019_202,矢倉中飛車,Yagura Central Rook
+voice_019_203,平目,Flounder
+voice_019_204,向飛車,Opposing Rook
+voice_019_205,ダイレクト向かい飛車,Direct Opposing Rook
+voice_019_206,鬼殺し向かい飛車,Demon Killer Opposing Rook
+voice_019_207,メリケン向かい飛車,American Opposing Rook
+voice_019_208,天彦流向かい飛車,Amahiko-Style Opposing Rook
+voice_019_209,菜々河流向かい飛車,Nanakawa-Style Opposing Rook
+voice_019_210,阪田流向飛車,Sakata-Style Opposing Rook
+voice_019_211,天彦流▲6六角,Amahiko-Style ▲6-6 Bishop
+voice_019_212,菜々河流△4四角,Nanakawa-Style △4-4 Bishop
+voice_019_213,相振り飛車,Double Ranging Rook
+voice_019_214,角交換振り飛車,Bishop Exchange Ranging Rook
+voice_019_215,陽動振り飛車,Feint Ranging Rook
+voice_019_216,振り飛車ミレニアム,Ranging Rook Millennium
+voice_019_21671,四間飛車。隙は見逃さぬぞ。,Fourth File Rook. I won't miss an opening.
+voice_019_21672,目覚めの四間飛車じゃ。,Behold my awakened Fourth File Rook!
+voice_019_217,一間飛車,First File Rook
+voice_019_218,一間飛車穴熊,First File Rook Anaguma
+voice_019_219,九間飛車,Ninth File Rook
+voice_019_220,Uターン飛車,U-Turn Rook
+voice_019_221,７二飛亜急戦,7-2 Rook Semi-Rapid Attack
+voice_019_222,玉頭銀,King-Head Silver
+voice_019_223,右玉,Right King
+voice_019_224,糸谷流右玉,Itodani-Style Right King
+voice_019_225,こいなぎ流右玉,Koinagi-Style Right King
+voice_019_226,セカステ右玉,Second Stage Right King
+voice_019_227,高田流左玉,Takada-Style Left King
+voice_019_228,嬉野流,Ureshino Style
+voice_019_229,新嬉野流,New Ureshino Style
+voice_019_230,鬼殺し,Demon Killer
+voice_019_231,新鬼殺し,New Demon Killer
+voice_019_232,かまいたち戦法,Kamaitachi Strategy
+voice_019_233,筋違い角,Wrong-Diagonal Bishop
+voice_019_234,相筋違い角,Double Wrong-Diagonal Bishop
+voice_019_235,筋違い角阪田流,Sakata Wrong-Diagonal Bishop
+voice_019_236,稲庭戦法,Inaniwa Strategy
+voice_019_237,阪田流2手目△9四歩,Sakata-Style Move 2 △9-4 Pawn
+voice_019_238,角頭歩戦法,Bishop-Head Pawn Strategy
+voice_019_239,5手爆弾,5-Move Bomb
+voice_019_240,目くらまし戦法,Blinding Strategy
+voice_019_241,暴銀,Rampaging Silver
+voice_019_242,風車,Windmill
+voice_019_243,きmきm金,Kim Kim Gold
+voice_019_244,カニカニ金,Crab-Crab Gold
+voice_019_245,カニカニ銀,Crab-Crab Silver
+voice_019_246,ゴリゴリ金,Grinding Gold
+voice_019_247,間宮久夢流,Mamiya Kyumu Style
+voice_019_248,金沢流,Kanazawa Style
+voice_019_249,都成流,Tonari Style
+voice_019_250,やばボーズ流,Yaba-Bozu Style
+voice_019_251,xaby角,xaby Bishop
+voice_019_252,GAVA角,GAVA Bishop
+voice_019_253,パックマン戦法,Pac-Man Strategy
+voice_019_254,カメレオン戦法,Chameleon Strategy
+voice_019_255,カリスマウィルス,Charisma Virus
+voice_019_256,ショーダンシステム,Shodan System
+voice_019_257,ハチワンシステム,81 System
+voice_019_258,メイドシステム,Maid System
+voice_019_259,村田システム,Murata System
+voice_019_260,ドラゴンスペシャル,Dragon Special
+voice_019_261,アユムスペシャル,Ayumu Special
+voice_019_262,"新年早々、甲斐甲斐しく仕えて愛いやつじゃ。
+特別に今年一年、おぬしに幸運を約束してやろう。","So attentive, right from the start of the new year. What a dear. I grant you good fortune for the entire year."
+voice_019_263,"ふぁ〜あ……世間ではバレンタインという菓子を捧げる日らしいな。
+ほれ、いつも妾を甘やかしてくれるおぬしへの褒美じゃ。
+これからも妾を精一杯お世話するのじゃぞ。","Yaaawn... Apparently Valentine's Day is when people offer sweets. Here, a reward for always spoiling me. Keep taking good care of me."
+voice_019_265,ふふっ、よいのう。,"Hehe, how lovely."
+voice_019_266,ゆくぞ。,Here I come.
+voice_019_267,くふふっ。,Hee hee.
+voice_019_270,おぬし,You there.
+voice_019_271,どうするかのぅ,What shall I do?
+voice_019_273,妾が、じゃぞ？,"Me, of all people?"
+voice_019_274,あいわかった。,Understood.
+voice_019_275,やかましいっ！,Quiet!
+voice_019_277,ねむぃのう……,So sleepy...
+voice_019_279,信じておるぞ。,I believe in you.
+voice_019_280,な、なんじゃとっ！？,W-what did you say?!
+voice_019_281,ぬっ！？,Huh?!
+voice_019_282,それは違うじゃろ。,That's not right.
+voice_019_296,工藤流陽動振り飛車,Kudo-Style Feint Ranging Rook
+voice_019_300,ここじゃ。妾の目に狂いはない。,Here. My eyes never deceive me.
+voice_019_301,ここへ駒を運べ。,Move your piece here.
+voice_019_311,ふぅ。少々、熱くなりすぎたかの。,Whew... I got a little carried away.
+voice_019_312,息災かのう。,Keeping well?
+voice_019_313,礼を言おう。,You have my thanks.
+voice_019_314,むにゃ……あと五年……。,Mmm... Five more years...
+voice_019_315,ふぁ〜……妾をつついても、ご利益は出ぬぞ〜,Yaaawn... Poking me won't earn you a blessing.
+voice_019_316,すぴー……すぴー……むにゃ……。,Zzz... Zzz... Mmm...
+voice_019_317,人間の客に紛れておるとき、たまに頭を撫でられるのじゃ。解せぬ。,"Sometimes when I mingle with the human customers, they pat my head. How puzzling."
+voice_019_318,ふぁ。呼んだかのう。,Yawn... You called?
+voice_019_319,初夢の微睡み,First Dream of the Year
+voice_019_501,よろしく頼むぞい,Let's have a good game.
+voice_019_502,やるのぅ,Impressive.
+voice_019_503,ふむふむ,"I see, I see."
+voice_019_504,ふむぅ,Hmm.
+voice_019_505,すまぬのう,Forgive me.
+voice_019_506,なんじゃと？,What was that?
+voice_019_507,目覚めた妾は、ちと手強いぞ。,I'm quite a handful when I'm awake.
+voice_019_701,ふぁ〜あ……,Yaaawn...
+voice_019_702,すぴー……,Zzz...
+voice_019_703,むにゃ……,Mmm...
